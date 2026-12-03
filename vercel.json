@@ -30,6 +30,10 @@
       "destination": "/cloud/26.12.0.cl/",
       "statusCode": 301 },
     {
+      "source": "/cloud",
+      "destination": "/cloud/26.12.0.cl/",
+      "statusCode": 301 },
+    {
       "source": "/mobile",
       "destination": "/mobile/4.6.0/",
       "statusCode": 301 },
@@ -39,7 +43,7 @@
       "statusCode": 301 },
     {
       "source": "/software",
-      "destination": "/software/26.3.0.sw/",
+      "destination": "/software/26.9.0.sw/",
       "statusCode": 301 },
     {
       "source": "/agentspot",
