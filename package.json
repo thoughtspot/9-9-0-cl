@@ -2,7 +2,7 @@
   "private": "true",
   "scripts": {
     "plain-install": "npm i --cache=.cache/npm --no-optional",
-    "build": "antora antora-playbook.yml --stacktrace --fetch --clean"
+    "build": "SPOTLINE_AI=true antora antora-playbook.yml --stacktrace --fetch --clean"
   },
   "devDependencies": {
     "antora": "^3.1.10"
