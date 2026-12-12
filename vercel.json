@@ -1,5 +1,10 @@
 {
   "cleanUrls": true,
+  "build": {
+    "env": {
+      "SPOTLINE_AI": "true"
+    }
+  },
   "redirects": [
     {
       "source": "/home",
